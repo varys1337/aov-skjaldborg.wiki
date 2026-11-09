@@ -34,8 +34,6 @@ The displayed summary combines relevant sources such as base skill, situation an
 - The attacker has no attack-ready weapon, natural attack or suitable hand-to-hand option.
 - A previous Age of Vikings combat card is still unresolved.
 
-Related: [[Defending-and-Reactions]], [[Aimed-Blows]], [[Disarming-and-Stunning]], [[Split-Attacks-and-Two-Weapon-Fighting]].
-
 ---
 
 # Defending and Reactions
@@ -269,8 +267,6 @@ The **Disengage** options can also identify Knockback as a way to break close-co
 ## Important limitation: displaced paths
 
 Knockback can calculate and record displacement, but the released module does **not** guarantee full collision-aware handling of every point along a forced-movement path. Where walls, difficult terrain, blocked cells or other obstacles matter, the GM should check the endpoint and adjudicate the movement rather than assume a completely simulated push.
-
-Related: [[Engagement-and-Disengaging]], [[Prone-Evasion-and-Conditions]], [[GM-Settings-Reference]].
 
 ---
 
