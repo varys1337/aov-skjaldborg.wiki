@@ -224,44 +224,7 @@ The GM chooses who can see a token's planned movement route while hovering over 
 
 The default is **permission based**. The plan still exists even when the route preview is hidden.
 
-## Keep the map readable
+### Keep the map readable
 
 If several indicators overlap, consider enabling only the ones that help your group. Reduce opacity or turn off the reach visualizer when it distracts from the map. These are presentation choices, not replacements for the relevant combat procedures.
 ---
-
-# Phase Reports
-
-**Phase Reports** are optional combat summaries posted in Foundry chat when the encounter enters selected phases. They help the GM track what changed without inspecting every combatant separately.
-
-## Configure reports
-
-The GM opens **Game Settings → Configure Settings → Skjaldborg → Configure phase reports**.
-
-1. Under **Report phases**, check the phases for which you want a report.
-2. Choose a **Delivery mode**:
-   - **Public chat card**: one report visible to everyone.
-   - **Whispered chat card**: private, audience-specific reports.
-3. If using whispers, choose **Whisper recipients**:
-   - **Gamemasters only**, or
-   - **Gamemasters and players**.
-4. If players receive whispers, set their **Player report scope**:
-   - **All capable combatants**, or
-   - **Player-owned combatants only**.
-5. Save the configuration and test a phase transition.
-
-## What is included?
-
-Depending on the combat state and selected scope, a report can summarize the **round**, **phase**, combatants and DEX information such as changes from movement or weapon readiness.
-
-## Who can see what?
-
-- **Public delivery** creates a report intended for everyone.
-- With **GM-only whispers**, the report is visible only to the GM audience.
-- With **GM-and-player whispers**, the module creates separate reports with their appropriate scope.
-- **GM-private intent text is not included in player report content** according to the module's report settings.
-
-The **Player report scope** option applies to player whispers. It does not reduce the detail in a full GM report or a deliberately public report.
-
-## Suggested starting point
-
-For a new table, choose **whispered reports to GMs only** and enable the phases you most want to audit. Add player delivery later if it helps the group.
