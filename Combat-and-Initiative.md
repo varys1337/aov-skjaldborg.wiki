@@ -174,8 +174,11 @@ Use **Disengage** from your available combat actions. The dialog offers supporte
 
 ## Common situations
 
-**I cannot move my engaged token normally.** This is an expected restriction of the engagement workflow. Choose an appropriate disengagement option instead of dragging the token repeatedly.
+**I cannot move my engaged token normally.** 
+- This is an expected restriction of the engagement workflow. Choose an appropriate disengagement option instead of dragging the token repeatedly.
 
-**I am fighting a mounted opponent.** The module warns that a normal retreat from a mounted foe may not be allowed without circumstances such as an obstacle or other protection. Ask the GM to adjudicate an exception, or consider **Flee**.
+**I am fighting a mounted opponent.** 
+- The module warns that a normal retreat from a mounted foe may not be allowed without circumstances such as an obstacle or other protection. Ask the GM to adjudicate an exception, or consider **Flee**.
 
-**I am retreating but my Attack action is blocked.** A fighting retreat allows defensive actions rather than a normal offensive turn under the implemented workflow.
+**I am retreating but my Attack action is blocked.** 
+- A fighting retreat allows defensive actions rather than a normal offensive turn under the implemented workflow.
