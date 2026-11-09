@@ -15,6 +15,15 @@ Use this page when a button is missing, an action is blocked, or you are unsure 
 
 The ring requires an owned actor, the normal **Token HUD**, and **Enable token action ring**. Open the Token HUD and look for **Open action ring** near its standard controls. Its shortcuts come from the actor hotbar's quick-access circles.
 
+## I cannot move my engaged token normally.** 
+This is an expected restriction of the engagement workflow. Choose an appropriate disengagement option instead of dragging the token repeatedly.
+
+## I am fighting a mounted opponent.** 
+The module warns that a normal retreat from a mounted foe may not be allowed without circumstances such as an obstacle or other protection. Ask the GM to adjudicate an exception, or consider **Flee**.
+
+## I am retreating but my Attack action is blocked.** 
+A fighting retreat allows defensive actions rather than a normal offensive turn under the implemented workflow.
+
 ## I cannot declare an intent
 
 Check that you used **right-click** on the Combat action, not left-click. Make sure you control the actor and that an active GM is connected during the encounter. The **Utility** button is an exception: right-click opens Utility.
