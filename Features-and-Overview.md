@@ -5,7 +5,7 @@
 Skjaldborg adds guided combat actions, declaration and movement planning, additional combat consequences, and a quick-access character interface. It works alongside the Age of Vikings system: your character sheet, core checks, combat cards, hit locations and wounds still come from Age of Vikings.
 
 ---
-## Settings startup.
+## Settings startup
 
 The **Enable Skjaldborg full combat workflow** world setting starts **off**. The GM must enable it to use the Planning–Movement–Resolution–Bookkeeping combat workflow. Its status is separate from the client-specific action interface controls.
 
