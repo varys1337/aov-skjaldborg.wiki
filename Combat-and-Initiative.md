@@ -139,7 +139,7 @@ Instead of every combatant moving immediately as a player drags a token, the ful
 
 ## Being engaged changes what you can do
 
-If your character is already **Engaged**, ordinary movement planning can be blocked. Use a suitable **Disengage**, **Retreat** or **Flee** declaration instead, and follow the rules for leaving close combat. See [[Engagement-and-Disengaging]].
+If your character is already **Engaged**, ordinary movement planning can be blocked. Use a suitable **Disengage**, **Retreat** or **Flee** declaration instead, and follow the rules for leaving close combat. See **Engagement-and-Disengaging**.
 
 ## How far can you move?
 
@@ -148,8 +148,6 @@ The module records and measures planned routes and uses them in applicable DEX/m
 **Visibility:** The GM decides who can preview routes by hovering over tokens: everyone, authorized observers/owners/GM, or nobody. A hidden preview does not mean that a plan was not recorded.
 
 **Limit:** The module does not guarantee collision-aware trajectory resolution for every forced displacement. Do not equate a valid planned route with an automatically adjudicated knockback/throw path.
-
-Related: [[Combat-Phases-and-Tracker]], [[Engagement-and-Disengaging]], [[Tactical-Overlays]].
 
 ---
 
