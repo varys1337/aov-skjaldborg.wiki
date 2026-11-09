@@ -4,38 +4,8 @@
 
 Skjaldborg adds guided combat actions, declaration and movement planning, additional combat consequences, and a quick-access character interface. It works alongside the Age of Vikings system: your character sheet, core checks, combat cards, hit locations and wounds still come from Age of Vikings.
 
-## Combat guides
-
-- Combat-Phases-and-Tracker — Planning, Movement, Resolution, Bookkeeping.
-- Declaring-Your-Intent — choosing, changing and committing actions.
-- Initiative-and-Action-Order — DEX order, delays, waiting and carryovers.
-- Movement-Planning — plot routes, waypoints and resolve planned movement.
-- Engagement-and-Disengaging — engaged foes, retreating and fleeing.
-- Melee-Attacks — make a normal attack and resolve the combat card.
-- Defending-and-Reactions — parries, dodges and defensive penalties.
-- Missile-Attacks — bows, thrown weapons, range and ammunition.
-- Aimed-Blows — attack locations or opponents' equipment.
-- Disarming-and-Stunning — specialized weapon attacks.
-- Grappling — holds, immobilization and throws.
-- Knockback — push opponents and resolve recovery.
-- Split-Attacks-and-Two-Weapon-Fighting — multiple or divided attacks.
-- Prone-Evasion-and-Conditions — status effects and positional modifiers.
-- Rune-Magic-and-Seidur — preparation, casting and rituals.
-
-## Character interface and GM tools
-
-- Actor-Hotbar — character tabs and on-canvas controls.
-- Quick-Access-and-Action-Ring — customize shortcuts and use the Token HUD ring.
-- Weapons-Shields-and-Equipment — readied weapons, shield protection and utility options.
-- Wellbeing-and-Wounds — hit-location view and wound management.
-- Tactical-Overlays — reach, engagement, intents and movement previews.
-- Phase-Reports — combat reports in chat.
-- GM-Settings-Reference — a readable guide to every major option.
-- Troubleshooting-and-FAQ — problems, permissions and safe recovery.
-- Known-Limitations — what is automated and what is not.
-
 ---
-## Turn on the features you need
+## Settings startup.
 
 The **Enable Skjaldborg full combat workflow** world setting starts **off**. The GM must enable it to use the Planning–Movement–Resolution–Bookkeeping combat workflow. Its status is separate from the client-specific action interface controls.
 
@@ -52,7 +22,7 @@ Open these configuration menus to prepare your table:
 
 ---
 
-## Your five main steps
+## Turn cheat-sheet
 
 1. **Select your character's token.** If enabled, the actor hotbar shows the character you control. The hotbar requires one unambiguous owned actor; you may not see it when no suitable actor is selected.
 2. **Choose an action.** Use the **Combat** section for Attack, Missile, Grapple, Knockback, Evade, Magic, Disengage, Wait, Delay, Utility or Other, as available.
