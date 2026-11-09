@@ -71,7 +71,7 @@ Each phase also has **Track current turn**. Enable it for a phase that should mo
 - Choose whether whispers go to **GMs only** (default) or **GMs and players**.
 - For player whispers, choose **all capable combatants** or **player-owned combatants only** (default).
 
-See [[Phase-Reports]] for examples and privacy considerations.
+See **Phase-Reports **for examples and privacy considerations.
 
 ## Diagnostic and advanced settings
 
@@ -80,7 +80,3 @@ The module also contains internal and advanced settings for movement diagnostics
 ## A sensible baseline
 
 Start with **all four phases**, **normal sequential Planning**, **strict commit off**, **automatic reactions off**, **permission-based route previews**, and optional overlays disabled until wanted. Once a few practice rounds run correctly, enable additional features one at a time.
-
-Related: [[Quick-Start-for-GMs]], [[Combat-Phases-and-Tracker]], [[Tactical-Overlays]].
-
----
