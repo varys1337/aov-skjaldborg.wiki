@@ -1,6 +1,6 @@
 
 
-## Melee Attacks
+# Melee Attacks
 
 The **Attack Roll** dialog helps you assemble a melee attack before passing the check to the normal Age of Vikings combat-card workflow.
 
