@@ -44,8 +44,6 @@ Resting opacity is the idle transparency; the bar becomes fully visible while ho
 
 The module does not create missing actor skills, weapons, Rune Scripts, wounds or history entries. If a tab says **No magic**, **No equipment** or **No skills**, first check the records on the actual Age of Vikings actor sheet.
 
-Related: [[Quick-Access-and-Action-Ring]], [[Weapons-Shields-and-Equipment]], [[Wellbeing-and-Wounds]].
-
 ---
 
 ## Quick Access and Action Ring
@@ -114,7 +112,7 @@ Outside combat, the readied state can still be changed, but there is no active c
 
 ## Two weapons
 
-In **Utility → Two-Weapon**, inspect the primary and secondary readied weapons. The feature reports when the two-weapon option is available, including the underlying eligible weapon/skill requirement. See [[Split-Attacks-and-Two-Weapon-Fighting]].
+In **Utility → Two-Weapon**, inspect the primary and secondary readied weapons. The feature reports when the two-weapon option is available, including the underlying eligible weapon/skill requirement.
 
 ## Shields and covered locations
 
@@ -223,8 +221,4 @@ The GM chooses who can see a token's planned movement route while hovering over 
 | **Do not show planned trajectories** | Nobody sees the route preview. |
 
 The default is **permission based**. The plan still exists even when the route preview is hidden.
-
-### Keep the map readable
-
-If several indicators overlap, consider enabling only the ones that help your group. Reduce opacity or turn off the reach visualizer when it distracts from the map. These are presentation choices, not replacements for the relevant combat procedures.
 ---
